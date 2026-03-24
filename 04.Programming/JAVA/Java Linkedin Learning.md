@@ -5,4 +5,4 @@ Static Member
 A part of a class that is accessible through the class and belongs to that class
 
 
-#Programming
+#Programming #Java

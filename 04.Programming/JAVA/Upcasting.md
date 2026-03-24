@@ -1,4 +1,4 @@
-#Programming
+#Programming #Java
 Refers to assigning a sub class object to a super class
 
 Syntax: SuperClass ref = new SubClass();

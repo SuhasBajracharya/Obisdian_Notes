@@ -1,4 +1,4 @@
-#Programming
+#Programming #Java
 Downcasting refers to conversion of superclass reference back to a subclass reference
 It is the reverse of [[Upcasting]]
 It is not safe by default and requires explicit casting

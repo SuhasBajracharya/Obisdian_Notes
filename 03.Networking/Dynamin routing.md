@@ -21,7 +21,7 @@ EIFRP (Advanced Distance Vector): Cisco-proprietary, supports unequal cost load 
 
 ### Routing Algorithm Types:
 
-Distance vector: Choose path based on hop count (eg: RIP)
+Distance vector: Choose path based on hop count (eg: RIP) 
 Link-State: Builds a map of the entire network(eg: OSFF)
 Path vector: Maintains path information(eg: BCP)
 

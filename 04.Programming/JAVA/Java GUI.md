@@ -1,4 +1,4 @@
-
+#Java  #Programming
 In java to interact with GUI components we use 
 a) AWT 
 b) Swing
@@ -83,4 +83,3 @@ genderComboBox.addItem("Other");
 [[Event Handling]]
 
 
-#Programming

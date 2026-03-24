@@ -1,4 +1,3 @@
-[[Python]]
 **kaliGPT prompt:**
 ok lets start from the beginning i have 2 pcs one has kali in vm and another has windows 11 help me with all the steps mentioned below in detail
 
@@ -19,4 +18,4 @@ will we use netcat listener??
 
 [[ngrok tunneling]]
 
-#CyberSecurity #Programming 
+#CyberSecurity #Programming  #Python

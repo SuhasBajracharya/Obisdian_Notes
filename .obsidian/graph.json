@@ -8,10 +8,38 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "tag:#CyberSecurity  ",
+      "query": "path:\"02.CyberSecurity/Red Team\"  ",
       "color": {
         "a": 1,
-        "rgb": 14701138
+        "rgb": 16711680
+      }
+    },
+    {
+      "query": "path:\"02.CyberSecurity/Blue Team\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 13311
+      }
+    },
+    {
+      "query": "tag:#Python  ",
+      "color": {
+        "a": 1,
+        "rgb": 16514816
+      }
+    },
+    {
+      "query": "tag:#Java  ",
+      "color": {
+        "a": 1,
+        "rgb": 11391195
+      }
+    },
+    {
+      "query": "tag:#Programming  ",
+      "color": {
+        "a": 1,
+        "rgb": 15073182
       }
     },
     {
@@ -36,37 +64,37 @@
       }
     },
     {
-      "query": "tag:#GameDev  ",
+      "query": "tag:#Unity",
       "color": {
         "a": 1,
         "rgb": 16777215
       }
     },
     {
-      "query": "tag:#Java  ",
+      "query": "#Literature",
       "color": {
         "a": 1,
-        "rgb": 46320
+        "rgb": 13481368
       }
     },
     {
-      "query": "tag:#Python  ",
+      "query": "tag:#IoT  ",
       "color": {
         "a": 1,
-        "rgb": 16514816
+        "rgb": 16748288
       }
     }
   ],
   "collapse-display": true,
   "showArrow": true,
-  "textFadeMultiplier": -1,
-  "nodeSizeMultiplier": 0.891145833333333,
-  "lineSizeMultiplier": 0.68803979964803,
+  "textFadeMultiplier": -0.3,
+  "nodeSizeMultiplier": 0.553326403326403,
+  "lineSizeMultiplier": 0.431081081081081,
   "collapse-forces": false,
-  "centerStrength": 0.338541666666667,
-  "repelStrength": 7.5,
-  "linkStrength": 0.942708333333333,
-  "linkDistance": 123,
-  "scale": 0.5553309056579324,
-  "close": false
+  "centerStrength": 0.516141001855288,
+  "repelStrength": 7.75361781076067,
+  "linkStrength": 1,
+  "linkDistance": 30,
+  "scale": 0.6618061709715469,
+  "close": true
 }

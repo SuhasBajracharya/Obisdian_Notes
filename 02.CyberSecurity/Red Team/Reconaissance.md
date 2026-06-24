@@ -1,3 +1,4 @@
 [[nmap]]
 [[gobuster]]
+[[OSINT]]
 #CyberSecurity

@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "15f3f213fcf6bcc7",
+            "id": "52572e8fcf77facc",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -16,8 +16,23 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
+          },
+          {
+            "id": "67490e652a241cc5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02.CyberSecurity/Red Team/JWT attacks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "JWT attacks"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -49,7 +64,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "unity",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -144,18 +159,29 @@
               "icon": "lucide-list",
               "title": "Outline of OSINT"
             }
+          },
+          {
+            "id": "7299b30ae4b65bc3",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 558.5,
+    "width": 200,
     "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
+      "switcher:Open quick switcher": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
@@ -163,53 +189,55 @@
       "bases:Create new base": false
     }
   },
-  "active": "15f3f213fcf6bcc7",
+  "active": "e40571ce97422239",
   "lastOpenFiles": [
-    "04.Programming/Python/PythonCoursework.md",
-    "04.Programming/Swap without temp variable.md",
-    "04.Programming/Fibonacci sequence.md",
-    "04.Programming/Python/FastAPI.md",
-    "04.Programming/Python/flask.md",
-    "04.Programming/Python/List.md",
-    "04.Programming/Python/Persistent Revershell using python.md",
-    "04.Programming/Python/Python File Handling.md",
-    "04.Programming/JAVA/Downcasting.md",
-    "04.Programming/JAVA/Event Handling.md",
-    "04.Programming/JAVA/Exception handlers.md",
-    "04.Programming/JAVA/Instanceof.md",
-    "04.Programming/JAVA/Java GUI.md",
-    "04.Programming/JAVA/Java Linkedin Learning.md",
-    "04.Programming/JAVA/Widening.md",
-    "04.Programming/JAVA/Upcasting.md",
-    "04.Programming/JAVA/Type Casting.md",
-    "04.Programming/JAVA/Narrowing.md",
-    "04.Programming/JAVA/Java File Handling.md",
-    "02.CyberSecurity/nmap.md",
-    "02.CyberSecurity/Metasploitable Pentesting.md",
-    "02.CyberSecurity/Google Dorking.md",
-    "attachments/Pasted image 20260323123623.png",
-    "CTF.md",
+    "04.Programming/GameDev/Optimization for WebGL.md",
+    "04.Programming/HTTP.md",
+    "04.Programming/JWT.md",
+    "02.CyberSecurity/Red Team/JWT attacks.md",
+    "03.Networking/DNS.md",
+    "02.CyberSecurity/Red Team/Red Team.md",
+    "04.Programming/Web.md",
     "03.Networking/Dynamin routing.md",
+    "03.Networking/TACACS+.md",
+    "03.Networking/Subnetting.md",
+    "03.Networking/subnets.md",
     "03.Networking/Static Routing.md",
-    "[link](.md",
+    "03.Networking/Router IDs.md",
+    "03.Networking/RADIUS.md",
+    "03.Networking/R1Pv1.md",
+    "03.Networking/PAT.md",
+    "03.Networking/OSPF.md",
+    "03.Networking/NetworkTools.md",
+    "03.Networking/NAT.md",
+    "03.Networking/Internet Protocol (IP).md",
+    "03.Networking/DHCP.md",
+    "03.Networking/Cisco ACS.md",
+    "03.Networking/ARPANET.md",
+    "03.Networking/Wildcard mask.md",
+    "03.Networking/Private IP.md",
+    "04.Programming/attachments/Pasted image 20260603154945.png",
+    "04.Programming/attachments",
+    "04.Programming/Cookies.md",
+    "02.CyberSecurity/Blue Team",
+    "02.CyberSecurity/Red Team",
+    "attachments/Pasted image 20260503074322.png",
+    "attachments/Pasted image 20260503074254.png",
+    "attachments/Pasted image 20260503073347.png",
+    "01.AI/Untitled.canvas",
+    "attachments/Pasted image 20260427125206.png",
+    "07.Literature",
+    "06.IOT",
+    "attachments/Pasted image 20260323123623.png",
+    "attachments/Pasted image 20260325115104.png",
+    "attachments/Pasted image 20260409100748.png",
+    "attachments/Pasted image 20260330170224.png",
+    "attachments/Pasted image 20260330122747.png",
+    "Untitled.canvas",
     "attachments",
-    "03.Networking/attachments/Pasted image 20260226104008.png",
-    "03.Networking/attachments/Pasted image 20260226103811.png",
-    "03.Networking/attachments/Pasted image 20250811090522.png",
-    "03.Networking/attachments/Pasted image 20250811090026.png",
-    "03.Networking/attachments/Pasted image 20250811085547.png",
-    "05.DevOps/attachments/Pasted image 20260306215417.png",
-    "Pasted image 20260320173546.png",
-    "03.Networking/attachments/Pasted image 20260321083602.png",
     "03.Networking/attachments",
-    "05.DevOps/attachments/Pasted image 20260321083533.png",
     "05.DevOps/attachments",
     "04.Programming/GameDev",
-    "05.DevOps",
-    "04.Programming/Python",
-    "04.Programming/JAVA",
-    "04.Programming",
-    "03.Networking",
-    "02.CyberSecurity"
+    "05.DevOps"
   ]
 }

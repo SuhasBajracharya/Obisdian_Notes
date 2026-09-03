@@ -3,4 +3,5 @@
 [[HTTP]]
 [[Cookies]]
 [[DNS]]
-[[JWT]]
+[[Authorization]]
+[[Frontend]]

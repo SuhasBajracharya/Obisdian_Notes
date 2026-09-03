@@ -42,4 +42,12 @@ The JWT specification is actually very limited. It only defines a format for rep
 
 In other words, a JWT is usually either a JWS or JWE token. When people use the term "JWT", they almost always mean a JWS token. JWEs are very similar, except that the actual contents of the token are encrypted rather than just encoded.
 
+### How is JWT used for authorization??
+
+JWT is used for authorization not authentication, to make sure that the user that sends request to the server is the same user that is logged in.
+
+![[Pasted image 20260731101609.png]]
+![[Pasted image 20260731102814.png]]
+
+
 [[JWT attacks]]

@@ -4,35 +4,66 @@
     "type": "split",
     "children": [
       {
-        "id": "5eb541bc6d8473af",
+        "id": "28dc8c463906d888",
         "type": "tabs",
         "children": [
           {
-            "id": "52572e8fcf77facc",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "67490e652a241cc5",
+            "id": "17670b87eee11b78",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02.CyberSecurity/Red Team/JWT attacks.md",
+                "file": "04.Programming/Web.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "JWT attacks"
+              "title": "Web"
+            }
+          },
+          {
+            "id": "a5566c02591fca2d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Frontend.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Frontend"
+            }
+          },
+          {
+            "id": "26f34da050d693dd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "React.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "React"
+            }
+          },
+          {
+            "id": "fc1aa6ad3488b776",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DOM.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "DOM"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -52,7 +83,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -64,7 +97,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "unity",
+                "query": "Cyber",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -89,7 +122,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 248.5
+    "width": 248.5,
+    "collapsed": true
   },
   "right": {
     "id": "364c731088db8948",
@@ -189,50 +223,49 @@
       "bases:Create new base": false
     }
   },
-  "active": "e40571ce97422239",
+  "active": "17670b87eee11b78",
   "lastOpenFiles": [
-    "04.Programming/GameDev/Optimization for WebGL.md",
-    "04.Programming/HTTP.md",
-    "04.Programming/JWT.md",
-    "02.CyberSecurity/Red Team/JWT attacks.md",
-    "03.Networking/DNS.md",
-    "02.CyberSecurity/Red Team/Red Team.md",
+    "React.md",
+    "attachments/Pasted image 20260902103636.png",
+    "DOM.md",
+    "Frontend.md",
     "04.Programming/Web.md",
+    "SSRF.md",
+    "02.CyberSecurity/Red Team/Red Team.md",
+    "04.Programming/GameDev/Backend Integration.md",
+    "04.Programming/GameDev/Cyber Centric Island.md",
+    "attachments/Pasted image 20260825161422.png",
+    "02.CyberSecurity/Red Team/Reconaissance.md",
+    "02.CyberSecurity/Red Team/nmap.md",
+    "Authorization.md",
+    "Session ID.md",
+    "SqlMap.md",
+    "04.Programming/GameDev/Optimization for WebGL.md",
+    "02.CyberSecurity/Red Team/gobuster.md",
+    "04.Programming/JWT.md",
+    "04.Programming/attachments/Pasted image 20260731102814.png",
+    "02.CyberSecurity/Red Team/JWT attacks.md",
+    "attachments/Pasted image 20260731102414.png",
+    "attachments/Pasted image 20260731102355.png",
+    "04.Programming/attachments/Pasted image 20260731101609.png",
+    "04.Programming/Python/FastAPI.md",
+    "01.AI/AI Influencer.md",
+    "04.Programming/HTTP.md",
+    "04.Programming/GameDev/EmojiFix.md",
+    "02.CyberSecurity/Red Team/linpeas.md",
+    "03.Networking/DNS.md",
     "03.Networking/Dynamin routing.md",
     "03.Networking/TACACS+.md",
-    "03.Networking/Subnetting.md",
-    "03.Networking/subnets.md",
-    "03.Networking/Static Routing.md",
-    "03.Networking/Router IDs.md",
-    "03.Networking/RADIUS.md",
-    "03.Networking/R1Pv1.md",
-    "03.Networking/PAT.md",
-    "03.Networking/OSPF.md",
-    "03.Networking/NetworkTools.md",
-    "03.Networking/NAT.md",
-    "03.Networking/Internet Protocol (IP).md",
-    "03.Networking/DHCP.md",
-    "03.Networking/Cisco ACS.md",
-    "03.Networking/ARPANET.md",
-    "03.Networking/Wildcard mask.md",
-    "03.Networking/Private IP.md",
     "04.Programming/attachments/Pasted image 20260603154945.png",
     "04.Programming/attachments",
-    "04.Programming/Cookies.md",
     "02.CyberSecurity/Blue Team",
     "02.CyberSecurity/Red Team",
     "attachments/Pasted image 20260503074322.png",
     "attachments/Pasted image 20260503074254.png",
     "attachments/Pasted image 20260503073347.png",
     "01.AI/Untitled.canvas",
-    "attachments/Pasted image 20260427125206.png",
     "07.Literature",
     "06.IOT",
-    "attachments/Pasted image 20260323123623.png",
-    "attachments/Pasted image 20260325115104.png",
-    "attachments/Pasted image 20260409100748.png",
-    "attachments/Pasted image 20260330170224.png",
-    "attachments/Pasted image 20260330122747.png",
     "Untitled.canvas",
     "attachments",
     "03.Networking/attachments",
